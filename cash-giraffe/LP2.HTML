@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download Cash Giraffe and get 15,000 FREE coins! Earn real money playing mobile games.">
+    <title>Cash Giraffe - Get 15,000 FREE Coins!</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 3em;
+            margin: 30px 0;
+        }
+
+        .logo-text {
+            font-size: 2em;
+            font-weight: bold;
+            color: white;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin: 30px 0;
+            line-height: 1.2;
+        }
+
+        .highlight {
+            color: #FFD23F;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .phone-preview {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 400px;
+        }
+
+        .phone-icon {
+            font-size: 8em;
+            margin: 20px 0;
+        }
+
+        .coins-display {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 2em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .offer-box {
+            background: rgba(255, 255, 255, 0.15);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px auto;
+            max-width: 500px;
+        }
+
+        .offer-amount {
+            font-size: 4em;
+            font-weight: bold;
+            color: #FFD23F;
+            margin: 10px 0;
+        }
+
+        .offer-text {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6B35, #E85A2A);
+            color: white;
+            padding: 25px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.5);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.7);
+        }
+
+        .timer {
+            font-size: 1.2em;
+            margin: 20px 0;
+            color: #FFD23F;
+        }
+
+        #countdown {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .features {
+            margin: 60px 0;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .feature-icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .steps {
+            margin: 60px 0;
+        }
+
+        .step {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+
+        .step-number {
+            font-size: 3em;
+            font-weight: bold;
+            color: #FFD23F;
+            margin-bottom: 10px;
+        }
+
+        .step-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .testimonials {
+            margin: 60px 0;
+        }
+
+        .testimonial {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+
+        .stars {
+            color: #FFD23F;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-size: 1.1em;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .author {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .offer-amount {
+                font-size: 3em;
+            }
+
+            .download-btn {
+                padding: 20px 40px;
+                font-size: 1.2em;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🦒</div>
+        <div class="logo-text">Cash Giraffe</div>
+
+        <h1>
+            Turn Your Gaming Time<br>
+            Into <span class="highlight">Real Money</span>
+        </h1>
+
+        <p class="subtitle">
+            Play fun mobile games and earn cash rewards you can withdraw via PayPal or gift cards!
+        </p>
+
+        <div class="phone-preview">
+            <div class="phone-icon">📱</div>
+            <div class="coins-display">
+                🪙 15,000 COINS
+            </div>
+            <p>💰 Today's Earnings: $12.50</p>
+        </div>
+
+        <div class="offer-box">
+            <p class="offer-text">🎁 GET</p>
+            <div class="offer-amount">15,000</div>
+            <p class="offer-text">FREE COINS when you download today!</p>
+        </div>
+
+        <a href="https://lockedapp.store/cl/i/grrwvp" class="download-btn" id="downloadBtn">
+            📱 DOWNLOAD NOW
+        </a>
+
+        <div class="timer">
+            ⏰ Offer expires in: <span id="countdown">23:59:45</span>
+        </div>
+
+        <div class="features">
+            <h2>Why Choose Cash Giraffe?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <div class="feature-title">Play & Earn</div>
+                    <p>Download games and earn cash while playing!</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💸</div>
+                    <div class="feature-title">Fast Payouts</div>
+                    <p>Cash out via PayPal or gift cards instantly</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <div class="feature-title">Daily Bonuses</div>
+                    <p>Get extra coins every day you log in</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <div class="feature-title">Top Rated</div>
+                    <p>Join over 1 million happy users!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="steps">
+            <h2>Start Earning in 3 Easy Steps</h2>
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-title">Download & Sign Up</div>
+                <p>Get the app and instantly receive 15,000 welcome coins!</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-title">Play Fun Games</div>
+                <p>Browse hundreds of games. The more you play, the more you earn!</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-title">Cash Out Instantly</div>
+                <p>Redeem your coins for real cash or gift cards. Minimum just $0.20!</p>
+            </div>
+        </div>
+
+        <div class="testimonials">
+            <h2>What Our Users Say</h2>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"I've made over $200 in just 3 months playing games I actually enjoy. The bonus coins really helped me get started!"</p>
+                <div class="author">- Sarah M.</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Finally, a rewards app that actually pays! Got my first PayPal payment within a week. Super easy and fun to use."</p>
+                <div class="author">- James T.</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Love earning money while having fun! The games are high quality and the cashout process is incredibly smooth."</p>
+                <div class="author">- Lisa K.</div>
+            </div>
+        </div>
+
+        <div class="offer-box">
+            <h2>Ready to Start Earning?</h2>
+            <p>Join over 1 million users making money playing mobile games!</p>
+            
+            <a href="https://lockedapp.store/cl/i/grrwvp" class="download-btn" id="downloadBtn2">
+                📱 DOWNLOAD CASH GIRAFFE NOW
+            </a>
+
+            <p style="margin-top: 20px;">✓ Secure Download  ✓ No Credit Card  ✓ 100% Free</p>
+        </div>
+
+        <div class="footer">
+            <div class="logo">🦒</div>
+            <div class="logo-text">Cash Giraffe</div>
+            <p style="margin-top: 20px;">Turn your gaming time into real money!</p>
+            <p style="margin-top: 10px; opacity: 0.7;">© 2024 Cash Giraffe Landing Page</p>
+        </div>
+    </div>
+
+    <script>
+        function updateCountdown() {
+            var now = new Date().getTime();
+            var tomorrow = new Date();
+            tomorrow.setHours(24, 0, 0, 0);
+            var distance = tomorrow - now;
+
+            var hours = Math.floor((distance % (86400000)) / 3600000);
+            var minutes = Math.floor((distance % 3600000) / 60000);
+            var seconds = Math.floor((distance % 60000) / 1000);
+
+            var countdown = document.getElementById('countdown');
+            if (countdown) {
+                countdown.textContent = 
+                    (hours < 10 ? '0' : '') + hours + ':' +
+                    (minutes < 10 ? '0' : '') + minutes + ':' +
+                    (seconds < 10 ? '0' : '') + seconds;
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>
